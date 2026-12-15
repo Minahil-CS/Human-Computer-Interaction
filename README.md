@@ -1,64 +1,46 @@
-# UAF LMS - Usability Evaluation & UX Redesign
+# HCI Course Portfolio - UAF LMS Usability & UX Redesign
 
-A Human-Computer Interaction (HCI) project that evaluates the existing University of Agriculture Faisalabad (UAF) Learning Management System and proposes a clearer, more user-friendly student interface.
+Human-Computer Interaction (HCI) course work by **Minahil Fatima**, BS Computer Science, University of Agriculture Faisalabad (UAF), Semester 7. The repository starts with a usability evaluation and UX redesign of the UAF Learning Management System (Week 1) and continues with the weekly HCI tasks.
 
-**Existing system:** https://lms.uaf.edu.pk/
+**Existing system:** https://lms.uaf.edu.pk/  
 **Figma prototype:** [View Prototype](https://www.figma.com/design/N0ByaDQ1xhNTZrrjY6UotD/UAF-LMS---UX-Redesign?node-id=1-3&t=l8grymIqyYdTnSPt-1)
 
-## Objectives
-- Evaluate the existing LMS interface
-- Identify navigation and usability problems
-- Apply HCI and usability principles
-- Design improved screens and an interactive Figma prototype
+## Weekly Progress
 
-## Key Findings
-- Overloaded navigation sidebar
-- Long course lists across semesters
-- Confusing "Courses" vs "My Courses"
-- Unclear topic organization
+| Week | Topic | Deliverable | Folder |
+|---|---|---|---|
+| 1 | HCI introduction, existing interface evaluation, prototyping setup | UAF LMS usability evaluation, redesigned screens, Figma prototype | [week-01-introduction-and-lms-evaluation](week-01-introduction-and-lms-evaluation) |
+| 2 | Task-Centered Process & Task Analysis | Hierarchical Task Analysis (HTA) diagram and report | [week-02-task-analysis](week-02-task-analysis) |
+| 3 | Development of Concrete Task Examples | 3 task examples with user expectation matrices | [week-03-task-examples](week-03-task-examples) |
+| 4 | Evaluation of Designs via Task-Centered Walk-Through | Low-fi wireframes and walk-through evaluation log | [week-04-walkthrough](week-04-walkthrough) |
+| 5 | UCD Assumptions & Personas | Personas and empathy maps report | [week-05-personas](week-05-personas) |
+| 6 | Participatory Design & User Involvement | Co-design kit, card sorting and requirements document | [week-06-participatory-design](week-06-participatory-design) |
+
+Weeks 2-6 use the **Campus Library Book Search & Reservation** system as the exercise context.
+
+## Week 1 Highlights (UAF LMS)
+- Overloaded navigation sidebar and confusing "Courses" vs "My Courses"
 - Reported navigation delay with unclear feedback
-- Limited progress visibility
-- Poor visual hierarchy
-- Overloaded profile page and a legacy ICQ field
+- Limited progress visibility and poor visual hierarchy
+- Redesign applies Nielsen's usability heuristics in a navy-blue, white and light-grey design system
 
-Full list: [`research/usability-findings.md`](research/usability-findings.md)
-
-## HCI Principles Applied
-Based on Nielsen's usability heuristics:
-- **Visibility of system status:** clear loading and progress feedback
-- **Consistency and standards:** one clear naming for course sections
-- **Recognition over recall:** simpler navigation, fewer hidden options
-- **Aesthetic and minimalist design:** reduced clutter, stronger visual hierarchy
-
-## Proposed Redesign
-Four screens in a navy-blue, white and light-grey design system.
-
-### Student Dashboard
-![Student Dashboard](wireframes/student-dashboard.png)
-
-### My Courses
-![My Courses](wireframes/my-courses.png)
-
-### Course Details
-![Course Details](wireframes/course-details.png)
-
-### Student Profile
-![Student Profile](wireframes/student-profile.png)
+Details: [Week 1 README](week-01-introduction-and-lms-evaluation/README.md)
 
 ## Repository Structure
-- `research/` - project overview, usability evaluation, findings, HCI principles
-- `screenshots/` - existing LMS interface evidence (personal information redacted)
-- `wireframes/` - redesigned screens (exports from Figma)
-- `ui-design/` - UI design exports
-- `prototype/` - Figma prototype link
+```
+uaf-lms-ux-redesign/
+├── README.md
+├── week-01-introduction-and-lms-evaluation/   (research, screenshots, wireframes, ui-design, prototype)
+├── week-02-task-analysis/
+├── week-03-task-examples/
+├── week-04-walkthrough/
+├── week-05-personas/
+└── week-06-participatory-design/
+```
+Each week folder has its own README and report files (`.docx` and `.pdf`).
 
 ## Status
-Week 1 done: HCI introduction, existing interface evaluation, prototyping environment setup. Work in progress, updated weekly.
-
-## Author
-**Minahil**
-BS Computer Science, University of Agriculture Faisalabad (UAF)
-Course: Human-Computer Interaction (HCI) | Semester: 7
+Work in progress, updated weekly.
 
 ## Disclaimer
 This is an independent academic UX concept. It is not an official UAF project and does not modify the actual university LMS.
